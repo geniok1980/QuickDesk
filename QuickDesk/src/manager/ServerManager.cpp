@@ -10,7 +10,7 @@ namespace quickdesk {
 namespace {
 
 constexpr char kLegacyOfficialServerUrl[] = "ws://qdsignaling.quickcoder.cc:8060";
-constexpr char kOfficialServerUrl[] = "wss://qdsignaling.quickcoder.cc";
+constexpr char kOfficialServerUrl[] = "wss://rkdash.com/v1/realtime/signal";
 
 } // namespace
 

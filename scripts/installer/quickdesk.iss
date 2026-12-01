@@ -1,11 +1,11 @@
 ; QuickDesk Inno Setup Script
 ; Version placeholders are replaced by package_qd_win.bat before compilation
 
-#define MyAppName "QuickDesk"
-#define MyAppPublisher "QuickCoder"
-#define MyAppURL "https://github.com/user/QuickDesk"
+#define MyAppName "RKDash Remote"
+#define MyAppPublisher "RKDash"
+#define MyAppURL "https://rkdash.com"
 #define MyAppExeName "QuickDesk.exe"
-#define MyAppCopyright "Copyright (C) QuickCoder 2018-2038. All rights reserved."
+#define MyAppCopyright "MIT License. Client based on QuickDesk by QuickCoder; packaging and settings by RKDash."
 
 ; These are set via /D command line options from package_qd_win.bat
 #ifndef MyAppVersion
@@ -22,7 +22,7 @@
 #endif
 
 [Setup]
-AppId={{B7E3F2A1-8C4D-4E5F-9A6B-1D2E3F4A5B6C}
+AppId={{39FFA10F-47AC-4748-B443-DACB5BEFEBF8}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppPublisher={#MyAppPublisher}
@@ -33,7 +33,7 @@ DefaultDirName={autopf}\{#MyAppName}
 DefaultGroupName={#MyAppName}
 DisableProgramGroupPage=no
 OutputDir={#MyOutputDir}
-OutputBaseFilename=QuickDesk-win-x64-setup
+OutputBaseFilename=RKDash-win-x64-setup
 SetupIconFile={#MyIconPath}
 UninstallDisplayIcon={app}\{#MyAppExeName}
 Compression=lzma2/max
@@ -50,6 +50,7 @@ CloseApplicationsFilter=*.exe
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "chinesesimplified"; MessagesFile: "ChineseSimplified.isl"
+Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
 
 [Messages]
 english.WelcomeLabel2=This will install [name/ver] on your computer.%n%nPlease read the following important information before continuing.

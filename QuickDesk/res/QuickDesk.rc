@@ -20,11 +20,11 @@ BEGIN
     BEGIN
         BLOCK "080404b0"
         BEGIN
-            VALUE "CompanyName", "QuickCoder"
-            VALUE "FileDescription", "QuickDesk"
+            VALUE "CompanyName", "RKDash"
+            VALUE "FileDescription", "RKDash Remote"
             VALUE "FileVersion", VERSION_RC_STR
-            VALUE "LegalCopyright", "Copyright (C) QuickCoder 2018-2038. All rights reserved."
-            VALUE "ProductName", "QuickDesk"
+            VALUE "LegalCopyright", "Copyright (C) QuickCoder 2018-2038; RKDash build. MIT License."
+            VALUE "ProductName", "RKDash Remote"
             VALUE "ProductVersion", VERSION_RC_STR
         END
     END

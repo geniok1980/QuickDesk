@@ -14,7 +14,7 @@ Window {
     width: 1280
     height: 720
     visible: true
-    title: qsTr("QuickDesk - Remote Desktop")
+    title: qsTr("RKDash Remote - Remote Desktop")
     
     // Properties
     property var clientManager: null

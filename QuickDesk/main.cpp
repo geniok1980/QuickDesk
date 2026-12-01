@@ -59,6 +59,8 @@ int main(int argc, char *argv[])
     // 放在ApplicationContext::init后面设置，否则OrganizationName会包含在QStandardPaths::AppLocalDataLocation目录中
     app.setOrganizationName("QuickCoder");
     app.setApplicationName("QuickDesk");
+    // Видимое имя — наше: панель задач, окна и «О программе» показывают RKDash.
+    app.setApplicationDisplayName("RKDash Remote");
 
     // 设置 Qt Quick Controls 使用 Basic 样式（允许完全自定义）
     QQuickStyle::setStyle("Basic");
